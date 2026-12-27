@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube Search</string>
+    <string name="search_hint">Search for videos</string>
+    <string name="search">Search</string>
+    <string name="sort_by">Sort by:</string>
+    <string name="duration">Duration:</string>
+    <string name="thumbnail">Video thumbnail</string>
+    <string name="start_message">Type something to start searching</string>
+
+    <string name="error_empty">Please enter a search word</string>
+    <string name="error_network">Connection failed, check your internet and try again</string>
+    <string name="error_no_results">No results found</string>
+    <string name="error_no_key">API key is missing, add it in local.properties</string>
+    <string name="error_bad_key">API key is not valid</string>
+    <string name="error_quota">Daily search limit is finished, try again later</string>
+    <string name="error_general">Something went wrong, try again</string>
+
+    <string-array name="sort_names">
+        <item>Relevance</item>
+        <item>View count</item>
+        <item>Rating</item>
+        <item>Date</item>
+    </string-array>
+    <!-- same order as sort_names -->
+    <string-array name="sort_values" translatable="false">
+        <item>relevance</item>
+        <item>viewCount</item>
+        <item>rating</item>
+        <item>date</item>
+    </string-array>
+
+    <string-array name="duration_names">
+        <item>Any</item>
+        <item>Under 4 min</item>
+        <item>4 - 20 min</item>
+        <item>Over 20 min</item>
+    </string-array>
+    <!-- same order as duration_names -->
+    <string-array name="duration_values" translatable="false">
+        <item>any</item>
+        <item>short</item>
+        <item>medium</item>
+        <item>long</item>
+    </string-array>
+</resources>
